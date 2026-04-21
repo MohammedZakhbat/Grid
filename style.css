@@ -1,0 +1,51 @@
+/* Style général */
+body {
+    margin: 0; /* enlève marges par défaut */
+    font-family: Arial, sans-serif; /* police */
+    background-color: #f5f5f5; /* fond gris clair */
+}
+
+header{
+    padding: 20px; /* espace intérieur */
+    text-align: center; /* centrer texte */
+    background-color:#e6dcdc ;
+}
+.container{
+    display: grid; /* ACTIVE GRID  */
+    grid-template-columns: repeat(3, 1fr); /* 3 colonnes égales */
+    gap: 20px; /* espace entre les cartes */
+    padding: 15px;
+}
+
+.grupo{
+    background: white; /* fond carte */
+    border-radius: 10px; /* coins arrondis */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* ombre */
+    overflow: hidden; /* coupe ce qui dépasse */
+    text-align: center;
+}
+.grupo img{
+    width: 250px;
+    height: 100px;
+    object-fit: fill; /* image bien cadrée */
+}
+
+.grupo h2 {
+    margin: 10px 0 5px;
+}
+.grupo p {
+    color: gray;
+    font-size: 14px;
+}
+
+/* responsive mobile*/
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 480px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
